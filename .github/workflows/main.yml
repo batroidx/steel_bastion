@@ -1,0 +1,55 @@
+name: Build Steel Bastion
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            artifact: linux
+          - os: windows-latest
+            artifact: windows
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Build fat JAR
+        run: mvn clean package
+
+      - name: Package app-image (Linux)
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          jpackage --type app-image \
+            --input target \
+            --main-jar steel_bastion-1.0-SNAPSHOT.jar \
+            --main-class com.shawarma.steel_bastion.Steel_bastion \
+            --name SteelBastion \
+            --dest target/app
+
+      - name: Package app-image (Windows)
+        if: matrix.os == 'windows-latest'
+        run: |
+          jpackage --type app-image ^
+            --input target ^
+            --main-jar steel_bastion-1.0-SNAPSHOT.jar ^
+            --main-class com.shawarma.steel_bastion.Steel_bastion ^
+            --name SteelBastion ^
+            --dest target/app
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SteelBastion-${{ matrix.artifact }}
+          path: target/app
