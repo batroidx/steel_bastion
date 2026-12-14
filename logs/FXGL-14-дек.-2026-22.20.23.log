@@ -1,0 +1,281 @@
+22:17:17.082 [main                     ] DEBUG Logger               - Configured Logger
+22:17:17.094 [main                     ] DEBUG GameApplication      - Logging settings
+Title: Steel Bastion
+Version: 0.0
+Width: 800
+Height: 600
+Fullscreen: false
+Intro: false
+Profiling: false
+Single step:false
+App Mode: DEVELOPER
+Menu Key: ESCAPE
+Stage Style: DECORATED
+Scene Factory: class com.almasb.fxgl.app.scene.SceneFactory
+
+22:17:17.609 [JavaFX Application Thread] DEBUG FXGLApplication      - Initializing FXGL
+22:17:17.615 [JavaFX Application Thread] INFO  Engine               - FXGL-25.0.1 (06.02.2026 21.21) on LINUX (J:25.0.4 FX:25.0.1)
+22:17:17.616 [JavaFX Application Thread] DEBUG Engine               - JRE Vendor Name: Ubuntu
+22:17:17.616 [JavaFX Application Thread] DEBUG Engine               - Running on OS: Linux version 7.0.0-31-generic
+22:17:17.616 [JavaFX Application Thread] DEBUG Engine               - Architecture: amd64
+22:17:17.616 [JavaFX Application Thread] INFO  Engine               - Source code and latest versions at: https://github.com/AlmasB/FXGL
+22:17:17.617 [JavaFX Application Thread] INFO  Engine               -       Ask questions and discuss at: https://github.com/AlmasB/FXGL/discussions
+22:17:17.789 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Creating a JavaFX scene
+22:17:17.976 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Target settings size: 800.0 x 600.0
+22:17:17.976 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled scene size:    800.0 x 600.0
+22:17:17.976 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled ratio: (1.0, 1.0)
+22:17:17.978 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Set initial scene to FXGLStartupScene
+22:17:17.985 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Opening main window
+22:17:18.048 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Window border size: (0.0, 35.0)
+22:17:18.048 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled size: 800.0 x 565.0
+22:17:18.048 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled ratio: (1.0, 0.9416666666666667)
+22:17:18.049 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scene size: 800.0 x 600.0
+22:17:18.049 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Stage size: 800.0 x 600.0
+22:17:18.061 [FXGL Background Thread 1 ] DEBUG Engine               - Initializing environment variables
+22:17:18.144 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - User app class for loading assets: class com.shawarma.steel_bastion.Steel_bastion
+22:17:18.145 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Applying CSS: fxgl_dark.css
+22:17:18.147 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/ui/css/fxgl_dark.css
+22:17:18.239 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Initializing application scenes
+22:17:18.330 [FXGL Background Thread 1 ] DEBUG GameWorld            - Game world initialized
+22:17:18.408 [FXGL Background Thread 1 ] DEBUG PhysicsWorld         - Physics world initialized: appHeight=600, physics.ppm=50,0
+22:17:18.408 [FXGL Background Thread 1 ] DEBUG PhysicsWorld         - Using strategy: BRUTE_FORCE
+22:17:18.415 [FXGL Background Thread 1 ] DEBUG GameScene            - Game scene initialized: 800x600
+22:17:18.434 [FXGL Background Thread 1 ] DEBUG FXGL.DefaultMenu     - createMenuBodyGameMenu()
+22:17:18.459 [FXGL Background Thread 1 ] DEBUG FXGL.DefaultMenu     - createOptionsMenu()
+22:17:18.483 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/textures/particles/smoke.png
+22:17:18.615 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/textures/particles/trace_horizontal.png
+22:17:18.673 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Application scenes initialized
+22:17:18.697 [FXGL Background Thread 1 ] DEBUG SystemBundleService  - Loading FXGL system data
+22:17:18.703 [FXGL Background Thread 1 ] DEBUG FileSystemAccess     - Reading from: /home/shawarma/NetBeansProjects/steel_bastion/system/fxgl.bundle
+22:17:18.714 [FXGL Background Thread 1 ] DEBUG SystemBundleService  - Bundle FXGL: {}
+22:17:18.714 [FXGL Background Thread 1 ] DEBUG UpdaterService       - Checking for updates
+22:17:18.721 [FXGL Background Thread 4 ] DEBUG FXGLApplication      - Loading fonts
+22:17:18.722 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/ui/fonts/VarelaRound-Regular.ttf
+22:17:18.723 [FXGL Background Thread 1 ] DEBUG FXGLApplication      - Loading default localization
+22:17:18.723 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/languages/english.lang
+22:17:18.732 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/ui/fonts/Abel-Regular.ttf
+22:17:18.735 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/ui/fonts/TerminalLandMono-Regular.otf
+22:17:18.738 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/ui/fonts/Courier-Prime.ttf
+22:17:18.745 [JavaFX Application Thread] DEBUG FXGLApplication      - Registering font factories with UI factory
+22:17:18.747 [FXGL Background Thread 1 ] INFO  FXGLApplication      - FXGL initialization took: 0,686 sec
+22:17:18.754 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Place Tower - LMB
+22:17:18.755 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/textures/fxgl_icon.png
+22:17:18.789 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/home/shawarma/.m2/repository/com/github/almasb/fxgl/25.0.1/fxgl-25.0.1.jar!/fxglassets/textures/fxgl_default_cursor.png
+22:17:18.806 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Screenshot - CTRL+8
+22:17:18.807 [JavaFX Application Thread] DEBUG Input                - Registered new binding: System info dump - CTRL+9
+22:17:18.807 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Restart - CTRL+R
+22:17:18.809 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Toggle Debug Camera - CTRL+7
+22:17:18.814 [JavaFX Application Thread] DEBUG LoopRunner           - Starting loop
+22:17:18.814 [JavaFX Application Thread] DEBUG LoopRunner           - Initializing JavaFX AnimationTimerLoop
+22:17:18.817 [JavaFX Application Thread] DEBUG GameApplicationServi - Starting new game
+22:17:18.818 [JavaFX Application Thread] DEBUG Input                - Clearing active input actions
+22:17:18.836 [JavaFX Application Thread] DEBUG GameApplicationServi - Removing overlay from FXGLStartupScene and adding to FXGLLoadingScene
+22:17:18.837 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - FXGLStartupScene -> FXGLLoadingScene
+22:17:18.837 [JavaFX Application Thread] DEBUG GameApplicationServi - Clearing previous game
+22:17:18.837 [JavaFX Application Thread] DEBUG GameScene            - Clearing game scene
+22:17:18.837 [JavaFX Application Thread] DEBUG GameWorld            - Clearing game world
+22:17:18.837 [JavaFX Application Thread] DEBUG PhysicsWorld         - Clearing physics world
+22:17:18.840 [FXGL Background Thread 1 ] DEBUG FXGLApplication      - Initializing game
+22:17:18.843 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/textures/bg.png
+22:17:18.936 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/textures/game_bg.png
+22:17:18.965 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/textures/fail.png
+22:17:19.008 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/music/bg_music.wav
+22:17:19.171 [FXGL Background Thread 1 ] DEBUG AudioPlayer          - Playing music com.almasb.fxgl.audio.Music@760816f1
+22:17:19.172 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/ui/fonts/arial.ttf
+22:17:19.190 [FXGL Background Thread 1 ] INFO  FXGLApplication      - Game initialization took: 0,350 sec
+22:17:19.191 [JavaFX Application Thread] DEBUG Input                - Clearing active input actions
+22:17:19.223 [JavaFX Application Thread] DEBUG GameApplicationServi - Removing overlay from FXGLLoadingScene and adding to GameScene
+22:17:19.224 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - FXGLLoadingScene -> GameScene
+22:17:19.541 [FXGL Background Thread 2 ] INFO  UpdaterService       - Your current version:  25.0.1
+22:17:19.542 [FXGL Background Thread 2 ] INFO  UpdaterService       - Latest stable version: 25
+22:17:21.719 [FXGL Background Thread 3 ] DEBUG Engine               - Logging environment variables
+22:17:21.720 [FXGL Background Thread 3 ] DEBUG Engine               - achievements: []
+22:17:21.720 [FXGL Background Thread 3 ] DEBUG Engine               - actualHeight: 565.0
+22:17:21.720 [FXGL Background Thread 3 ] DEBUG Engine               - actualHeightProperty: ReadOnlyDoubleProperty [value: 999.0]
+22:17:21.720 [FXGL Background Thread 3 ] DEBUG Engine               - actualWidth: 800.0
+22:17:21.720 [FXGL Background Thread 3 ] DEBUG Engine               - actualWidthProperty: ReadOnlyDoubleProperty [value: 1920.0]
+22:17:21.720 [FXGL Background Thread 3 ] DEBUG Engine               - appIcon: fxgl_icon.png
+22:17:21.721 [FXGL Background Thread 3 ] DEBUG Engine               - applicationMode: DEVELOPER
+22:17:21.721 [FXGL Background Thread 3 ] DEBUG Engine               - cSSList: [fxgl_dark.css]
+22:17:21.721 [FXGL Background Thread 3 ] DEBUG Engine               - collisionDetectionStrategy: BRUTE_FORCE
+22:17:21.721 [FXGL Background Thread 3 ] DEBUG Engine               - configClass: Optional.empty
+22:17:21.721 [FXGL Background Thread 3 ] DEBUG Engine               - credits: []
+22:17:21.721 [FXGL Background Thread 3 ] DEBUG Engine               - defaultCursor: CursorInfo(imageName=fxgl_default_cursor.png, hotspotX=7.0, hotspotY=6.0)
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - devBBoxColorProperty: ObjectProperty [value: 0xff0000ff]
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - devEnableDebugCameraProperty: BooleanProperty [value: false]
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - devSensorColorProperty: ObjectProperty [value: 0xffff00ff]
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - devShowBBoxProperty: BooleanProperty [value: false]
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - devShowPositionProperty: BooleanProperty [value: false]
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - enabledMenuItems: []
+22:17:21.722 [FXGL Background Thread 3 ] DEBUG Engine               - engineServices: [class com.almasb.fxgl.app.services.FXGLAssetLoaderService, class com.almasb.fxgl.app.FXGLApplication$GameApplicationService, class com.almasb.fxgl.app.services.FXGLDialogService, class com.almasb.fxgl.app.services.IOTaskExecutorService, class com.almasb.fxgl.io.FileSystemService, class com.almasb.fxgl.localization.LocalizationService, class com.almasb.fxgl.app.services.SystemBundleService, class com.almasb.fxgl.profile.SaveLoadService, class com.almasb.fxgl.ui.FXGLUIFactoryServiceProvider, class com.almasb.fxgl.ui.FXGLDialogFactoryServiceProvider, class com.almasb.fxgl.audio.AudioPlayer, class com.almasb.fxgl.notification.impl.NotificationServiceProvider, class com.almasb.fxgl.achievement.AchievementService, class com.almasb.fxgl.cutscene.CutsceneService, class com.almasb.fxgl.minigames.MiniGameService, class com.almasb.fxgl.net.NetService, class com.almasb.fxgl.app.services.UpdaterService, class com.almasb.fxgl.dev.DevService]
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fontGame: Abel-Regular.ttf
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fontMono: TerminalLandMono-Regular.otf
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fontSizeScaleUI: 1.0
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fontText: Courier-Prime.ttf
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fontUI: VarelaRound-Regular.ttf
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fpsRefreshRate: 500.0 ms
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - fullScreen: BooleanProperty [value: false]
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - gameDifficulty: MEDIUM
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - gameDifficultyProperty: ObjectProperty [value: MEDIUM]
+22:17:21.723 [FXGL Background Thread 3 ] DEBUG Engine               - globalMusicVolume: 0.5
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - globalMusicVolumeProperty: DoubleProperty [value: 0.5]
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - globalSoundVolume: 0.5
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - globalSoundVolumeProperty: DoubleProperty [value: 0.5]
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - height: 600
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - is3D: false
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isAndroid: false
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isBrowser: false
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isClickFeedbackEnabled: false
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isCloseConfirmation: false
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isDesktop: true
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isDeveloperMenuEnabled: false
+22:17:21.724 [FXGL Background Thread 3 ] DEBUG Engine               - isEmbedded: false
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isEntityPreloadEnabled: true
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isExperimentalTiledLargeMap: false
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isFileSystemWriteAllowed: true
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isFullScreenAllowed: false
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isFullScreenFromStart: false
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isGameMenuEnabled: true
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isIOS: false
+22:17:21.725 [FXGL Background Thread 3 ] DEBUG Engine               - isIntroEnabled: false
+22:17:21.726 [FXGL Background Thread 3 ] DEBUG Engine               - isLinux: true
+22:17:21.726 [FXGL Background Thread 3 ] DEBUG Engine               - isMac: false
+22:17:21.726 [FXGL Background Thread 3 ] DEBUG Engine               - isMainMenuEnabled: false
+22:17:21.726 [FXGL Background Thread 3 ] DEBUG Engine               - isManualResizeEnabled: true
+22:17:21.726 [FXGL Background Thread 3 ] DEBUG Engine               - isMobile: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isNative: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isPauseMusicWhenMinimized: true
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isPreserveResizeRatio: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isProfilingEnabled: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isScaleAffectedOnResize: true
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isSingleStep: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isUserProfileEnabled: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - isWindows: false
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - language: ObjectProperty [value: ENGLISH]
+22:17:21.727 [FXGL Background Thread 3 ] DEBUG Engine               - menuKey: ESCAPE
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - mouseSensitivity: 0.2
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - notificationViewClass: class com.almasb.fxgl.notification.view.XboxNotificationView
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - pixelsPerMeter: 50.0
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - platform: LINUX
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - prefHeightProperty: ReadOnlyDoubleProperty [value: 600.0]
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - prefWidthProperty: ReadOnlyDoubleProperty [value: 800.0]
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - profileDir: profiles/
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - profileName: StringProperty [value: DEFAULT]
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - randomSeed: -1
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - runtimeInfo: RuntimeInfo(platform=LINUX, version=25.0.1, build=06.02.2026 21.21)
+22:17:21.728 [FXGL Background Thread 3 ] DEBUG Engine               - saveFileExt: sav
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - scaledHeightProp$fxgl: DoubleProperty [bound, value: 999.0]
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - scaledWidthProp$fxgl: DoubleProperty [bound, value: 1920.0]
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - sceneFactory: com.almasb.fxgl.app.scene.SceneFactory@6db38dce
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - secondsIn24h: 60
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - soundMenuBack: menu/back.wav
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - soundMenuPress: menu/press.wav
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - soundMenuSelect: menu/select.wav
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - soundNotification: core/notification.wav
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - stageStyle: DECORATED
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - supportedLanguages: [ENGLISH, FRENCH, GERMAN, HUNGARIAN, RUSSIAN]
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - ticksPerSecond: -1
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - title: Steel Bastion
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - urlGithub: https://github.com/AlmasB/FXGL
+22:17:21.729 [FXGL Background Thread 3 ] DEBUG Engine               - urlLeaderboard: http://fxgl-top.herokuapp.com/
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - urlPOM: https://raw.githubusercontent.com/AlmasB/FXGL/release/README.md
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - userAppClass: class com.shawarma.steel_bastion.Steel_bastion
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - version: 0.0
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - versionCheckDays: 7
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - width: 800
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - Logging services
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.app.services.FXGLAssetLoaderService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.app.FXGLApplication$GameApplicationService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.app.services.FXGLDialogService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.app.services.IOTaskExecutorService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.io.FileSystemService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.localization.LocalizationService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.app.services.SystemBundleService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.profile.SaveLoadService
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.ui.FXGLUIFactoryServiceProvider
+22:17:21.730 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.ui.FXGLDialogFactoryServiceProvider
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.audio.AudioPlayer
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.notification.impl.NotificationServiceProvider
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.achievement.AchievementService
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.cutscene.CutsceneService
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.minigames.MiniGameService
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.net.NetService
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.app.services.UpdaterService
+22:17:21.731 [FXGL Background Thread 3 ] DEBUG Engine               - class com.almasb.fxgl.dev.DevService
+22:18:05.428 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@760816f1
+22:18:05.431 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/music/game_music.wav
+22:18:05.437 [JavaFX Application Thread] DEBUG AudioPlayer          - Playing music com.almasb.fxgl.audio.Music@2d226b6c
+22:18:07.376 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/textures/enemy.png
+22:18:09.253 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/textures/tower.png
+22:18:23.549 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@760816f1
+22:18:23.550 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@2d226b6c
+22:18:23.553 [JavaFX Application Thread] DEBUG AudioPlayer          - Playing music com.almasb.fxgl.audio.Music@760816f1
+22:18:30.804 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@760816f1
+22:18:30.833 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@2d226b6c
+22:18:30.833 [JavaFX Application Thread] DEBUG AudioPlayer          - Playing music com.almasb.fxgl.audio.Music@2d226b6c
+22:20:15.393 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/textures/win.png
+22:20:15.463 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@760816f1
+22:20:15.463 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@2d226b6c
+22:20:15.476 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/music/win.wav
+22:20:15.485 [JavaFX Application Thread] WARN  FXGLAssetLoaderServi - Failed to load file:/home/shawarma/NetBeansProjects/steel_bastion/target/classes/assets/music/win.wav
+MediaException: UNKNOWN : com.sun.media.jfxmedia.MediaException: Could not create player! : com.sun.media.jfxmedia.MediaException: Could not create player!
+	at javafx.scene.media.MediaException.exceptionToMediaException(MediaException.java:147)
+	at javafx.scene.media.MediaPlayer.init(MediaPlayer.java:518)
+	at javafx.scene.media.MediaPlayer.<init>(MediaPlayer.java:421)
+	at com.almasb.fxgl.audio.impl.DesktopAndMobileAudioLoader.loadAudio(DesktopAndMobileAudioLoader.kt:35)
+	at com.almasb.fxgl.audio.AudioPlayer.loadAudio(AudioPlayer.kt:193)
+	at com.almasb.fxgl.app.services.MusicAssetLoader.load(FXGLAssetLoaderService.kt:707)
+	at com.almasb.fxgl.app.services.MusicAssetLoader.load(FXGLAssetLoaderService.kt:703)
+	at com.almasb.fxgl.app.services.AssetLoader.load(FXGLAssetLoaderService.kt:642)
+	at com.almasb.fxgl.app.services.FXGLAssetLoaderService.load(FXGLAssetLoaderService.kt:547)
+	at com.almasb.fxgl.app.services.FXGLAssetLoaderService.load(FXGLAssetLoaderService.kt:524)
+	at com.almasb.fxgl.app.services.FXGLAssetLoaderService.load(FXGLAssetLoaderService.kt:513)
+	at com.almasb.fxgl.app.services.FXGLAssetLoaderService.loadMusic(FXGLAssetLoaderService.kt:229)
+	at com.almasb.fxgl.dsl.FXGL$Companion.loopBGM(FXGL.kt:413)
+	at com.almasb.fxgl.dsl.FXGL.loopBGM(FXGL.kt)
+	at com.shawarma.steel_bastion.Steel_bastion.showEndScreen(Steel_bastion.java:520)
+	at com.shawarma.steel_bastion.Steel_bastion.winGame(Steel_bastion.java:504)
+	at com.shawarma.steel_bastion.Steel_bastion.updateWaves(Steel_bastion.java:443)
+	at com.shawarma.steel_bastion.Steel_bastion.lambda$startGame$0(Steel_bastion.java:361)
+	at com.almasb.fxgl.time.TimerAction.update(TimerAction.kt:69)
+	at com.almasb.fxgl.time.Timer.update(Timer.kt:38)
+	at com.almasb.fxgl.scene.Scene.update(Scene.kt:104)
+	at com.almasb.fxgl.app.MainWindow.update$lambda$0(MainWindow.kt:121)
+	at com.almasb.fxgl.core.fsm.StateMachine.runOnActiveStates(StateMachine.kt:69)
+	at com.almasb.fxgl.app.MainWindow.update(MainWindow.kt:121)
+	at com.almasb.fxgl.app.FXGLApplication$GameApplicationService.onUpdate(FXGLApplication.kt:451)
+	at com.almasb.fxgl.app.Engine.loop(Engine.kt:133)
+	at com.almasb.fxgl.app.Engine.loop$lambda$0(Engine.kt:28)
+	at com.almasb.fxgl.app.LoopRunner.frame(LoopRunner.kt:157)
+	at com.almasb.fxgl.app.LoopRunner.access$frame(LoopRunner.kt:24)
+	at com.almasb.fxgl.app.LoopRunner$impl$2$1.onTick(LoopRunner.kt:79)
+	at com.almasb.fxgl.app.AnimationTimerLoop$timer$1.handle(LoopRunner.kt:179)
+	at javafx.animation.AnimationTimer$AnimationTimerReceiver.handle(AnimationTimer.java:51)
+	at com.sun.scenario.animation.AbstractPrimaryTimer.timePulseImpl(AbstractPrimaryTimer.java:342)
+	at com.sun.scenario.animation.AbstractPrimaryTimer$MainLoop.run(AbstractPrimaryTimer.java:247)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.pulse(QuantumToolkit.java:588)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.pulse(QuantumToolkit.java:572)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.pulseFromQueue(QuantumToolkit.java:565)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.lambda$runToolkit$0(QuantumToolkit.java:346)
+	at com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95)
+	at com.sun.glass.ui.gtk.GtkApplication._runLoop(Native Method)
+	at com.sun.glass.ui.gtk.GtkApplication.lambda$runLoop$0(GtkApplication.java:240)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: com.sun.media.jfxmedia.MediaException: Could not create player!
+	at com.sun.media.jfxmediaimpl.NativeMediaManager.getPlayer(NativeMediaManager.java:293)
+	at com.sun.media.jfxmedia.MediaManager.getPlayer(MediaManager.java:118)
+	at javafx.scene.media.MediaPlayer.init(MediaPlayer.java:474)
+	... 40 more
+
+22:20:15.487 [JavaFX Application Thread] DEBUG AudioPlayer          - Playing music com.almasb.fxgl.audio.Music@26abcc49
+22:20:21.237 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@760816f1
+22:20:21.238 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@2d226b6c
+22:20:21.240 [JavaFX Application Thread] DEBUG AudioPlayer          - Stopping music com.almasb.fxgl.audio.Music@26abcc49
+22:20:21.240 [JavaFX Application Thread] DEBUG AudioPlayer          - Playing music com.almasb.fxgl.audio.Music@760816f1
+22:20:23.938 [JavaFX Application Thread] DEBUG FXGLApplication      - Exiting FXGL
+22:20:23.938 [JavaFX Application Thread] DEBUG LoopRunner           - Stopping loop
+22:20:23.939 [JavaFX Application Thread] DEBUG SystemBundleService  - Saving FXGL system data
+22:20:23.942 [JavaFX Application Thread] DEBUG FileSystemAccess     - Writing to: /home/shawarma/NetBeansProjects/steel_bastion/system/fxgl.bundle
+22:20:23.945 [JavaFX Application Thread] DEBUG Async                - Shutting down background threads
+22:20:23.945 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Closing main window
+22:20:23.949 [JavaFX Application Thread] DEBUG Logger               - Closing Logger
