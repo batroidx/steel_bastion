@@ -40,13 +40,7 @@ jobs:
 
       - name: Package app-image (Windows)
         if: matrix.os == 'windows-latest'
-        run: |
-          jpackage --type app-image ^
-            --input target ^
-            --main-jar steel_bastion-1.0-SNAPSHOT.jar ^
-            --main-class com.shawarma.steel_bastion.Steel_bastion ^
-            --name SteelBastion ^
-            --dest target/app
+        run: jpackage --type app-image --input target --main-jar steel_bastion-1.0-SNAPSHOT.jar --main-class com.shawarma.steel_bastion.Steel_bastion --name SteelBastion --dest target/app
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
